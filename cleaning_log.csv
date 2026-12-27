@@ -1,0 +1,7 @@
+step,rows_affected,rows_before,rows_after,fix
+UTC timestamps converted to IST,102224,340249,340249,+5:30 on legacy_pos rows
+City spellings standardised,102359,340249,340249,13 spellings mapped to 4 cities
+Duplicate rows removed,3702,340249,336547,1133 exact copies; the rest are the same order logged by both systems
+Test orders removed,900,336547,335647,"is_test = True (customer C_TEST_QA, GMV 1)"
+Refund rows folded into parent order,10005,335647,325642,"refund column on the parent; dated by the ORDER time, not the refund time"
+Cancelled orders excluded,8661,325642,316981,analysis is on delivered orders
